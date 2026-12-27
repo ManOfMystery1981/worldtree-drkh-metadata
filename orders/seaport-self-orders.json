@@ -1,0 +1,109 @@
+{
+  "chain": "base",
+  "chainId": 8453,
+  "protocol": "Seaport 1.6",
+  "protocolAddress": "0x0000000000000068F116a894984e2DB1123eB395",
+  "conduit": "0x1E0049783F008A0085193E00003D00cd54003c71",
+  "conduitKey": "0x0000007b02230091a7ed01230072f7006a004d60a8d4e71d599b8104250f0000",
+  "validateTx": "0xdda33f4a4adc4549201a39d6d7fc6edf31cfd1a66637986552a61dc3b578f1ef",
+  "validateBlock": "75975574",
+  "gasUsed": "105277",
+  "note": "Exact face USDC, no marketplace fee. Buyer fulfills via Seaport fulfillOrder; approve USDC to conduit or Seaport per fulfiller conduitKey.",
+  "orders": [
+    {
+      "tokenId": "2001",
+      "faceUSDC": "1.00",
+      "atomicUSDC": "1000000",
+      "orderHash": "0x8c45fb065dbbf03a5a0052259bdb4e1251305f75bf7d387dcc0b27648c14a6b8",
+      "status": {
+        "isValidated": true,
+        "isCancelled": false,
+        "totalFilled": "0",
+        "totalSize": "0",
+        "verifiedRpcs": [
+          "mainnet.base.org",
+          "base-rpc.publicnode.com"
+        ]
+      },
+      "parameters": {
+        "offerer": "0xE03da18cc939bcE218066ad845179620FB1C9ed8",
+        "zone": "0x0000000000000000000000000000000000000000",
+        "offer": [
+          {
+            "itemType": 3,
+            "token": "0xc6175F58ffBb42D240220DBC64f6aBB4A6Ddd4Ba",
+            "identifierOrCriteria": "2001",
+            "startAmount": "1",
+            "endAmount": "1"
+          }
+        ],
+        "consideration": [
+          {
+            "itemType": 1,
+            "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "identifierOrCriteria": "0",
+            "startAmount": "1000000",
+            "endAmount": "1000000",
+            "recipient": "0xE03da18cc939bcE218066ad845179620FB1C9ed8"
+          }
+        ],
+        "orderType": 0,
+        "startTime": "1798385187",
+        "endTime": "1800977487",
+        "zoneHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "salt": "93928815407560187568343639353384777433",
+        "conduitKey": "0x0000007b02230091a7ed01230072f7006a004d60a8d4e71d599b8104250f0000",
+        "counter": "0"
+      },
+      "signature": "0xd89d4ab17d56034a58bda011a46c0da8967dace01f6ff9abf719a86997b69e38639d62345f4a0c6e483b1ba18514013d0d724b8dc82b6740554415b5a2552beb1b"
+    },
+    {
+      "tokenId": "2010",
+      "faceUSDC": "10.00",
+      "atomicUSDC": "10000000",
+      "orderHash": "0x568cc8c991bbb6e3b3674637149df254ed8cc35d7b7ad9c7fcf07ad1459a4bd3",
+      "status": {
+        "isValidated": true,
+        "isCancelled": false,
+        "totalFilled": "0",
+        "totalSize": "0",
+        "verifiedRpcs": [
+          "mainnet.base.org",
+          "base-rpc.publicnode.com"
+        ]
+      },
+      "parameters": {
+        "offerer": "0xE03da18cc939bcE218066ad845179620FB1C9ed8",
+        "zone": "0x0000000000000000000000000000000000000000",
+        "offer": [
+          {
+            "itemType": 3,
+            "token": "0xc6175F58ffBb42D240220DBC64f6aBB4A6Ddd4Ba",
+            "identifierOrCriteria": "2010",
+            "startAmount": "1",
+            "endAmount": "1"
+          }
+        ],
+        "consideration": [
+          {
+            "itemType": 1,
+            "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "identifierOrCriteria": "0",
+            "startAmount": "10000000",
+            "endAmount": "10000000",
+            "recipient": "0xE03da18cc939bcE218066ad845179620FB1C9ed8"
+          }
+        ],
+        "orderType": 0,
+        "startTime": "1798385187",
+        "endTime": "1800977487",
+        "zoneHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "salt": "134539263759828981572939201047504835920",
+        "conduitKey": "0x0000007b02230091a7ed01230072f7006a004d60a8d4e71d599b8104250f0000",
+        "counter": "0"
+      },
+      "signature": "0x9b35e4e5dd0d7fa0524a76f174303b37a08b2e3bcbc0b5c71ae197c5afb51b7643bbd3c9fac7c22ddffa8ae987ad7f5cf509a3036482ad9adffccff6674bcd101c"
+    }
+  ],
+  "fulfill": "Seaport 1.6 fulfillOrder(order, fulfillerConduitKey) on Base; buyer approves USDC to conduit 0x1E0049783F008A0085193E00003D00cd54003c71 (or Seaport if fulfillerConduitKey zero). Order parameters in file use OrderComponents (counter); for fulfillOrder parameters replace counter with totalOriginalConsiderationItems=1."
+}
