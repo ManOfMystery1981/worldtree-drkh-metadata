@@ -1,0 +1,56 @@
+{
+  "name": "WorldTree Promise to Pay \u2014 Allocated Claim WT-3-001",
+  "description": "Real value backing this token was already paid to the WorldTree Private Trust ledger before mint; the token records a sized allocation drawn on that prepaid ledger, it does not manufacture value. Charitable gift-donation exchange at equal value. Acceptance (/s/ + capacity + date/time + exact terms + packet hash) binds serial, settlement tx, and dated proof row. No profit promise, no fixed redemption marketed, not a payment stablecoin, no copyright transfer. Packet terms govern; metadata is a pointer, not the obligation.",
+  "image": "ipfs://REPLACE_WITH_IMAGE_CID",
+  "external_url": "https://basescan.org/token/0xc6175F58ffBb42D240220DBC64f6aBB4A6Ddd4Ba?a=2003",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "WorldTree Allocated Claim (DRKH)"
+    },
+    {
+      "trait_type": "Claim Type",
+      "value": "Allocated equity claim (prepaid trust ledger)"
+    },
+    {
+      "display_type": "number",
+      "trait_type": "Allocated Value (USD face)",
+      "value": 3
+    },
+    {
+      "trait_type": "Serial",
+      "value": "WT-3-001"
+    },
+    {
+      "trait_type": "Packet Hash (SHA-256)",
+      "value": "d0b29226b1ded5be4c4de80661ee695adccd6f081faa79ef75aad5d767ef5c2d"
+    },
+    {
+      "trait_type": "Allocation Minute Ref",
+      "value": "Minute 5 / sized release"
+    },
+    {
+      "trait_type": "Proof Row",
+      "value": "acceptance-recorded-settlement-pending"
+    },
+    {
+      "trait_type": "Settlement Network",
+      "value": "Base (eip155:8453)"
+    },
+    {
+      "trait_type": "Exchange Form",
+      "value": "Charitable gift-donation, equal value"
+    },
+    {
+      "trait_type": "Copyright",
+      "value": "Reserved \u2014 WorldTree Private Trust RES; display license only"
+    }
+  ],
+  "properties": {
+    "contract": "0xc6175F58ffBb42D240220DBC64f6aBB4A6Ddd4Ba",
+    "token_id": 2003,
+    "packet_sha256": "d0b29226b1ded5be4c4de80661ee695adccd6f081faa79ef75aad5d767ef5c2d",
+    "packet_terms_canonical": "WT-3-001|3|0xc6175F58ffBb42D240220DBC64f6aBB4A6Ddd4Ba|2003|charitable gift-donation exchange at equal value|delivery after verified settlement|no double recovery|no profit promise|not a payment stablecoin",
+    "trust_wallet": "0xE03da18cc939bcE218066ad845179620FB1C9ed8"
+  }
+}
