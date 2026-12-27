@@ -1,7 +1,7 @@
 {
   "name": "WorldTree Promise to Pay \u2014 Allocated Claim WT-1-20261227-001 (settled)",
   "description": "Real value backing this token was already paid to the WorldTree Private Trust ledger before mint; the token records a sized allocation drawn on that prepaid ledger, it does not manufacture value. Charitable gift-donation exchange at equal value. Acceptance (/s/ + capacity + date/time + exact terms + packet hash) binds serial, settlement tx, and dated proof row. No profit promise, no fixed redemption marketed, not a payment stablecoin, no copyright transfer. Packet terms govern; metadata is a pointer, not the obligation.",
-  "image": "ipfs://REPLACE_WITH_IMAGE_CID",
+  "image": "https://raw.githubusercontent.com/ManOfMystery1981/worldtree-drkh-metadata/main/images/darakh-keepsake.jpg",
   "external_url": "https://basescan.org/token/0xc6175F58ffBb42D240220DBC64f6aBB4A6Ddd4Ba?a=2001",
   "attributes": [
     {
