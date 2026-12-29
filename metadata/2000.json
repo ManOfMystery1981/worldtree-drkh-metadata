@@ -1,0 +1,27 @@
+{
+  "name": "WorldTree Promise to Pay — Allocated Claim WT-0.01-20261228-001 (penny proof tranche)",
+  "description": "First stranger purchase proof tranche, one allocation only, face $0.01 exact, not a discount. Claim itself against allocated value from the trust ledger, token tokenizes the claim, NFT backed by the token. Real value backing this token was already paid to the WorldTree Private Trust ledger before mint; the token records a sized allocation drawn on that prepaid ledger, it does not manufacture value. Charitable gift-donation exchange at equal value. Acceptance (/s/ + capacity + date/time + exact terms + packet hash) or Seaport fill binds serial, settlement tx, and dated proof row. Honest label: transferable at exact face, collectability unverified until a stranger fill closes and that row is public; stranger fills to date: zero. No profit promise, no fixed redemption marketed, not a payment stablecoin, no copyright transfer. Packet terms govern; metadata is a pointer, not the obligation.",
+  "image": "https://raw.githubusercontent.com/ManOfMystery1981/worldtree-drkh-metadata/main/images/darakh-keepsake.jpg",
+  "external_url": "https://basescan.org/token/0xc6175F58ffBb42D240220DBC64f6aBB4A6Ddd4Ba?a=2000",
+  "attributes": [
+    {"trait_type": "Collection", "value": "WorldTree Allocated Claim (DRKH)"},
+    {"trait_type": "Claim Type", "value": "Allocated equity claim (prepaid trust ledger)"},
+    {"display_type": "number", "trait_type": "Allocated Value (USD face)", "value": 0.01},
+    {"trait_type": "Serial", "value": "WT-0.01-20261228-001"},
+    {"trait_type": "Packet Hash (SHA-256)", "value": "614fc490768fd4c1fae3cb238209bc2594497477cc4511a3ee5f90adc527352b"},
+    {"trait_type": "Allocation Minute Ref", "value": "Minute 5 / sized release"},
+    {"trait_type": "Proof Row", "value": "open-2026-12-28 penny stranger proof, fills zero"},
+    {"trait_type": "Settlement Network", "value": "Base (eip155:8453)"},
+    {"trait_type": "Exchange Form", "value": "Charitable gift-donation, equal value"},
+    {"trait_type": "Copyright", "value": "Reserved — WorldTree Private Trust RES; display license only"}
+  ],
+  "properties": {
+    "contract": "0xc6175F58ffBb42D240220DBC64f6aBB4A6Ddd4Ba",
+    "token_id": 2000,
+    "packet_sha256": "614fc490768fd4c1fae3cb238209bc2594497477cc4511a3ee5f90adc527352b",
+    "trust_wallet": "0xE03da18cc939bcE218066ad845179620FB1C9ed8",
+    "serial": "WT-0.01-20261228-001",
+    "proof_row": "open-2026-12-28",
+    "face_usdc_atomic": "10000"
+  }
+}
