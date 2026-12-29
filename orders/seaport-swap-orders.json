@@ -1,0 +1,165 @@
+{
+  "chain": "base",
+  "chainId": 8453,
+  "protocol": "Seaport 1.6",
+  "protocolAddress": "0x0000000000000068F116a894984e2DB1123eB395",
+  "conduit": "0x1E0049783F008A0085193E00003D00cd54003c71",
+  "conduitKey": "0x0000007b02230091a7ed01230072f7006a004d60a8d4e71d599b8104250f0000",
+  "kind": "ETH swap orders (broker desk)",
+  "ethSpotUSD": 1524.62,
+  "ethSpotSource": "Coinbase spot",
+  "ethSpotAt": "2026-12-29T19:45:57.744Z",
+  "expiryUnix": 1799178358,
+  "expiryISO": "2027-01-05T19:45:58.000Z",
+  "validateTx": "0xb533f2792284dd7024a97f6fde760382245ceb8cba89be8d8507bf991d6a61b5",
+  "validateBlock": "76915930",
+  "gasUsed": "145266",
+  "effectiveGasPriceWei": "6002919",
+  "validateGasEstimate": "146425",
+  "validateEstCostUSD": 0.0015626973845,
+  "validateActualCostUSD": 0.0013294991803553973,
+  "walletETHBefore": "0.003385509202674887",
+  "walletETHAfter": "0.003384629690505316",
+  "note": "Offer DRKH token, consideration native ETH exact face at spot, zero fee. 7-day expiry: ETH amount fixed, dollar value moves with ETH; reprice/reissue on material drift or expiry. Fulfiller sends ETH value with fulfillOrder. DUPLICATE ORDERS: same allocations live Seaport USDC/OpenSea/Rarible; first fill wins across all venues, losers cancelled/unfillable after fill, no double allocation.",
+  "nftSwapTemplate": {
+    "signed": false,
+    "design": "Unsigned template only. No open any-NFT criteria order signed: criteria orders accept any token in a collection, so a worthless/spam NFT could fill equal-face claim blindly. Broker process: counterparty names their NFT (contract+tokenId+face basis), we verify equal face, then sign a taker-restricted Seaport swap order to their wallet (offer DRKH, consideration that exact ERC721/ERC1155 token, orderType restricted/zone as needed, short expiry). Atomic both-sides-one-transaction, no middleman, no sending first."
+  },
+  "orders": [
+    {
+      "tokenId": "2000",
+      "faceUSD": 0.01,
+      "considerationETH": "0.000006559011425798",
+      "considerationWei": "6559011425798",
+      "considerationUSDAtSpot": 0.010000000000000146,
+      "orderHash": "0x2e716a55b8a605cedaaffba10cc99697876493231a2697b97af0fdf4f32fbef5",
+      "status": {
+        "isValidated": true,
+        "isCancelled": false,
+        "totalFilled": "0",
+        "totalSize": "0"
+      },
+      "parameters": {
+        "offerer": "0xE03da18cc939bcE218066ad845179620FB1C9ed8",
+        "zone": "0x0000000000000000000000000000000000000000",
+        "offer": [
+          {
+            "itemType": 3,
+            "token": "0xc6175F58ffBb42D240220DBC64f6aBB4A6Ddd4Ba",
+            "identifierOrCriteria": "2000",
+            "startAmount": "1",
+            "endAmount": "1"
+          }
+        ],
+        "consideration": [
+          {
+            "itemType": 0,
+            "token": "0x0000000000000000000000000000000000000000",
+            "identifierOrCriteria": "0",
+            "startAmount": "6559011425798",
+            "endAmount": "6559011425798",
+            "recipient": "0xE03da18cc939bcE218066ad845179620FB1C9ed8"
+          }
+        ],
+        "orderType": 0,
+        "startTime": "1798573258",
+        "endTime": "1799178358",
+        "zoneHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "salt": "185621907380399402458429000707006548139",
+        "conduitKey": "0x0000007b02230091a7ed01230072f7006a004d60a8d4e71d599b8104250f0000",
+        "counter": "0"
+      },
+      "signature": "0xe48616b7d36420590b54a410aae0e73752e134431830a2183655ffb4bece9d0460318cfbc2b343449d15dcdc52aa3bf5d062d63febdcb5db6bb372eef42981521b"
+    },
+    {
+      "tokenId": "2001",
+      "faceUSD": 1,
+      "considerationETH": "0.000655901142579791",
+      "considerationWei": "655901142579791",
+      "considerationUSDAtSpot": 1.0000000000000009,
+      "orderHash": "0xe42f6a74c8f655be2c1f04d3e5a28ecf315092906c93a1fe14a45ab5d917f305",
+      "status": {
+        "isValidated": true,
+        "isCancelled": false,
+        "totalFilled": "0",
+        "totalSize": "0"
+      },
+      "parameters": {
+        "offerer": "0xE03da18cc939bcE218066ad845179620FB1C9ed8",
+        "zone": "0x0000000000000000000000000000000000000000",
+        "offer": [
+          {
+            "itemType": 3,
+            "token": "0xc6175F58ffBb42D240220DBC64f6aBB4A6Ddd4Ba",
+            "identifierOrCriteria": "2001",
+            "startAmount": "1",
+            "endAmount": "1"
+          }
+        ],
+        "consideration": [
+          {
+            "itemType": 0,
+            "token": "0x0000000000000000000000000000000000000000",
+            "identifierOrCriteria": "0",
+            "startAmount": "655901142579791",
+            "endAmount": "655901142579791",
+            "recipient": "0xE03da18cc939bcE218066ad845179620FB1C9ed8"
+          }
+        ],
+        "orderType": 0,
+        "startTime": "1798573258",
+        "endTime": "1799178358",
+        "zoneHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "salt": "319373955236449509090022142735585146404",
+        "conduitKey": "0x0000007b02230091a7ed01230072f7006a004d60a8d4e71d599b8104250f0000",
+        "counter": "0"
+      },
+      "signature": "0xc8872f27ba6affe14ce6c432c8ab4c594cbcf5908064217eed10c3c7e3ba4136572610d74dfb6e5c92c9a35f177d546679e3304469ed35fe583e06e05713a63a1c"
+    },
+    {
+      "tokenId": "2010",
+      "faceUSD": 10,
+      "considerationETH": "0.006559011425797904",
+      "considerationWei": "6559011425797904",
+      "considerationUSDAtSpot": 10,
+      "orderHash": "0xf8971a11899ea4d52785aac58dcd413ce63bbbbd7ef8081c3d3981de4cf69995",
+      "status": {
+        "isValidated": true,
+        "isCancelled": false,
+        "totalFilled": "0",
+        "totalSize": "0"
+      },
+      "parameters": {
+        "offerer": "0xE03da18cc939bcE218066ad845179620FB1C9ed8",
+        "zone": "0x0000000000000000000000000000000000000000",
+        "offer": [
+          {
+            "itemType": 3,
+            "token": "0xc6175F58ffBb42D240220DBC64f6aBB4A6Ddd4Ba",
+            "identifierOrCriteria": "2010",
+            "startAmount": "1",
+            "endAmount": "1"
+          }
+        ],
+        "consideration": [
+          {
+            "itemType": 0,
+            "token": "0x0000000000000000000000000000000000000000",
+            "identifierOrCriteria": "0",
+            "startAmount": "6559011425797904",
+            "endAmount": "6559011425797904",
+            "recipient": "0xE03da18cc939bcE218066ad845179620FB1C9ed8"
+          }
+        ],
+        "orderType": 0,
+        "startTime": "1798573258",
+        "endTime": "1799178358",
+        "zoneHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "salt": "54984146263696788191251879288445271123",
+        "conduitKey": "0x0000007b02230091a7ed01230072f7006a004d60a8d4e71d599b8104250f0000",
+        "counter": "0"
+      },
+      "signature": "0x3f66dc0068684beb7271737cf37340467c54959896ca12cf7744d7280dac184307d10b405a57d3874be6d4898cacb156b859f3fb569efaa26acf4517a121f52b1c"
+    }
+  ]
+}
